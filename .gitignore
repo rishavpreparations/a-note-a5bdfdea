@@ -8,3 +8,5 @@ build.mjs
 package.json
 package-lock.json
 # dist/ (the encrypted output) and the workflow ARE committed.
+
+# served file at root
