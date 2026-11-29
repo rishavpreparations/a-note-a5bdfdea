@@ -1,0 +1,10 @@
+# This repo is PUBLIC (free GitHub Pages). Only the encrypted dist/ may be published.
+# Everything sensitive stays local on this machine and is NEVER committed.
+node_modules/
+.work/
+.staticrypt.json
+src/
+build.mjs
+package.json
+package-lock.json
+# dist/ (the encrypted output) and the workflow ARE committed.
